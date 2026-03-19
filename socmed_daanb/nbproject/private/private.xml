@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/db/dbconnect.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/views/res/style.css</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/views/footer.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/views/header.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/login.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/models/login_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/models/register_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/index.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/models/add_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/models/load_account_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/views/timeline.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_daanb/models/load_all_posts.php</file>
+        </group>
+    </open-files>
+</project-private>

@@ -1,0 +1,164 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/*
+*/
+body{
+    background-color:  #5e3e3b;
+    font-family: 'Calibri';
+}
+
+.registration-form{
+    background-color:   bisque;
+    padding: 1em;
+    width:30%;
+    margin:2em auto;
+   
+}
+input{
+    display: block;
+    width:90%;
+    margin: .5em auto;
+    padding: .5em;
+    margin-top: .1em;
+    border-radius: 5px;
+    border: .1em solid;
+}
+label{
+    font-size: .8em;
+   
+}
+input [type='submit']{
+    background-color:   black;
+    color:   #000025;
+}
+.navbar{
+    background-color:  bisque;
+}
+.right-nav {
+    text-align: right;
+    display:inline-block;
+    width:85%;
+    margin: 0px;
+}
+.right-nav li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;    
+}
+.right-nav li:hover{
+    background-color: aquamarine;
+}
+.right-nav li:active{
+    background-color:  brown;
+}
+.left-nav {
+    text-align: left;
+    display:inline-block;
+    width: 100%;
+}
+.left-nav li{
+    list-style-type: none;
+    display:inline-block;
+    padding:1em;
+}
+.left-nav li:hover{
+    background-color:  burlywood;
+}
+.left-nav li:active{
+    background-color: #adbecf;
+}
+.logo{
+    background-image: url('logo.png');
+    background-size: 75%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width:1em;
+}
+a{
+    text-decoration: none;
+    color:#DAB8B7;
+}
+.title{
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: center;
+    color: #000025;
+    
+}
+.alert{
+    font-size: .8em;
+    font-weight: bold;
+    text-align: center;
+    color: #f05555;
+} 
+.container{
+    width:90%;
+    overflow: hidden;
+    position: relative;
+    margin:auto;
+    margin-top: 15px;
+    background-color: #ddeeff;
+    height: 100vh;
+    border-radius: 9px;
+    
+}
+.banner{
+    min-height: 20vh;
+    position: relative;
+    background-image: url('bannerbg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 9px;
+}
+.profile-pic{
+    background-color: #000025;
+    width:20vh;
+    height:20vh;
+    border-radius: 100px;
+    position: absolute;
+    top: 10vh;
+    left:10vh;
+    background-image: url('blossom.jpg');
+}
+#name{
+    padding:0px;
+    margin: 0px;
+    position: relative;
+    top:30vh;
+    left:25vh;
+    font-size: 2em;
+    color:  cadetblue;
+          
+}
+.post-container{
+    width:100%;
+    margin: auto;
+    margin-top:10vh;
+    box-sizing: border-box;
+}
+#post{
+    width:100%;
+    margin: auto 10px;
+    box-sizing: border-box;
+}
+#post-area{
+    resize: none;
+    width: 90%;
+    height: 2.5em;
+    box-sizing: border-box;
+    margin: auto 30px;
+    overflow: hidden;
+   
+}
+.account-post{
+    border: 0.2em solid;
+    border-color: #00499c;
+    margin: .5em;
+    padding: 0.3em;
+}
+.account-name{
+    font-weight: bold;
+}
